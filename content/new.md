@@ -1,0 +1,1 @@
+**Free Codes and Resources** for new and returning players can be found in **[here](https://discord.com/channels/1515454884378448002/1576243721547022356)**
