@@ -5,6 +5,7 @@ Please be sure to check out our <#1304022827824844842>  section! Here are a few 
 - [Store Guide](<https://discord.com/channels/1515454884378448002/1523659274826285216>) by Mythag Library
 - [Morimens Database and Teambuiler](<https://skeydb.com/#/database>) by Fjant
 - [Mechanics Calculator & Effect Search Engine](https://app.mothertree.workers.dev/) by Aurora
+- [D-tide map and enemy info and extra resources (basic Discord info requested only for the Borrow function)](https://shaggai.morimens-tools.workers.dev/) by 🐜
 ## Mode Specific
 - [P-Dive Shortest Map Analysis](<https://docs.google.com/document/d/1qABYDgIEdwhXKu6PSi8nUK3-1hJ3fZFYxFkvjUmpk60/edit?tab=t.0>) by Aurora
 ## Compendium
