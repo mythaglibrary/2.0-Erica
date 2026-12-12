@@ -7,7 +7,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `Dc5000`  **never expire**
 - `Silverkey`  **never expire**
 - `YouSavedMorimens`  **never expire**
-- `YJSA-AKBM-ENEN` <t:1796831940:R>
 - `VDUY-VPYD-DQBP` <t:1797004740:R>
 - `KMAT-DDSC-WRFQ` <t:1797263940:R>
 - `DC70000` <t:1797293040:R>
