@@ -12,5 +12,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `SYSV-GNQY-XDZL` <t:1798041540:R>
 - `YDAV-EPCD-PCVN` <t:1798214340:R>
 - `QLHG-HPPN-JZPS` <t:1798732740:R>
+- `PEDK-KJFE-GHZG` <t:1798671600:R>
 
 Please check in <#1515471175483129916> for future codes!
